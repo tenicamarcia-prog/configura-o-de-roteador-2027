@@ -286,7 +286,7 @@
     .badge-tag.red { background: rgba(239, 68, 68, .18); color: #fca5a5; border: 1px solid rgba(248, 113, 113, .38); }
 
     .hardware-photo-container { margin-top: .75rem; border-radius: .75rem; overflow: hidden; border: 1px solid rgba(36, 59, 123, .65); background: #070B1D; }
-    .hardware-photo-container img { display: block; width: 100%; max-height: 240px; object-fit: contain; }
+    .hardware-photo-container img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: contain; }
 
     /* Passos / Timeline */
     .steps-timeline { display: grid; gap: .85rem; margin: 1rem 0; }
@@ -295,7 +295,7 @@
     .step-body-title { margin: 0 0 .25rem; color: #F5F3FF; font-size: 1rem; }
     .step-body-text { margin: 0; color: #e2e0f5; font-size: .9rem; }
     .step-print-preview { margin-top: .65rem; border-radius: .65rem; overflow: hidden; border: 1px solid rgba(36, 59, 123, .6); background: #040814; }
-    .step-print-preview img { display: block; width: 100%; height: auto; }
+    .step-print-preview img { display: block; width: auto; max-width: 100%; max-height: 520px; height: auto; object-fit: contain; margin: 0 auto; }
     .step-print-caption { padding: .45rem .7rem; font-size: .78rem; color: #c4b5fd; background: #121A3D; }
 
     /* Vídeos */
@@ -303,8 +303,8 @@
     .topic-video-header { padding: .8rem 1.1rem; background: #121A3D; border-bottom: 1px solid rgba(36, 59, 123, .6); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
     .topic-video-title { margin: 0; color: #F5F3FF; font-size: 1rem; display: flex; align-items: center; gap: .45rem; }
     .topic-video-pill { padding: .2rem .65rem; border-radius: 999px; background: rgba(109, 40, 217, .28); border: 1px solid rgba(167, 139, 250, .45); color: #F5F3FF; font-size: .72rem; font-weight: 800; }
-    .topic-video-body { width: 100%; background: #000; }
-    .topic-video-body video { display: block; width: 100%; max-height: 460px; background: #000; }
+    .topic-video-body { width: 100%; background: #070B1D; display: flex; justify-content: center; }
+    .topic-video-body video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: 620px; object-fit: contain; background: #070B1D; }
     .topic-video-caption { padding: .7rem 1.1rem; background: #070B1D; border-top: 1px solid rgba(36, 59, 123, .5); font-size: .84rem; color: #c4b5fd; }
 
     /* Tabelas */
